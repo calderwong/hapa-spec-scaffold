@@ -1,0 +1,31 @@
+{
+  "id": "T-0001",
+  "title": "Deterministic artifact hash example",
+  "given": {
+    "seed": 42,
+    "state": "scaffold-only (no external deps)",
+    "beat": "hash:expected.json@v1"
+  },
+  "when": {
+    "type": "local",
+    "command": "python3 -c \"import hashlib;print('ok')\"",
+    "notes": "This sample test only validates snapshot + sha."
+  },
+  "then": {
+    "expects": [
+      {
+        "type": "file_exists",
+        "path": "expected.json"
+      },
+      {
+        "type": "sha256_equals",
+        "path": "expected.json",
+        "value": "REPLACE_ME"
+      }
+    ]
+  },
+  "artifacts": [
+    "expected.json",
+    "expected.sha256"
+  ]
+}

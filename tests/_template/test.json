@@ -1,0 +1,31 @@
+{
+  "id": "T-0000",
+  "title": "Template test \u2014 replace me",
+  "given": {
+    "seed": 0,
+    "state": "describe exact versions and env",
+    "beat": "operation/name@version"
+  },
+  "when": {
+    "type": "manual",
+    "command": "echo 'replace with curl/cli command'",
+    "notes": "If you add run.sh, keep this aligned."
+  },
+  "then": {
+    "expects": [
+      {
+        "type": "file_exists",
+        "path": "expected.json"
+      },
+      {
+        "type": "sha256_equals",
+        "path": "expected.json",
+        "value": "REPLACE_ME"
+      }
+    ]
+  },
+  "artifacts": [
+    "expected.json",
+    "expected.sha256"
+  ]
+}
