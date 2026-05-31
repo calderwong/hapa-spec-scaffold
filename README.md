@@ -6,6 +6,13 @@ Append-only Hapa specification scaffold and deterministic tests for small protoc
 
 Source workspace normalized for local Hapa development on 2026-05-22.
 
+2026-05-26 standards determination: **scaffold exception, not an active node app runtime**. This repository intentionally contains an append-only specification ledger and deterministic test harness. It does not currently provide or claim a loopback API, app CLI, UI shell, or UI README/Markdown viewer.
+
+See:
+
+- `AGENTS.md` for AI-agent operating guidance.
+- `docs/FEATURE_PARITY.md` for the Hapa node-app standard exception and promotion requirements.
+
 ## Setup
 
 ```bash
@@ -22,6 +29,7 @@ Edit SPEC.md and add cases under tests/.
 
 ```bash
 python3 tests/run_all.py
+python3 -m py_compile tests/run_all.py
 ```
 
 ## Project structure
@@ -62,9 +70,12 @@ Small append-only specification scaffold for keeping Hapa protocol specs and det
 
 ### Interfaces
 
-- Markdown SPEC.md
-- tests/run_all.py
-- tests/T-* cases
+- Markdown specification ledger: `SPEC.md`
+- Deterministic test harness: `python3 tests/run_all.py`
+- Test case folders: `tests/T-*`
+- Standards/parity note: `docs/FEATURE_PARITY.md`
+
+This scaffold intentionally has no runtime API, app CLI, UI shell, or UI README/Markdown viewer yet. If promoted into an active node app, add real API/CLI/UI/docs-viewer surfaces over a canonical feature spine before claiming Hapa node-app parity.
 
 ### Related Hapa nodes
 
