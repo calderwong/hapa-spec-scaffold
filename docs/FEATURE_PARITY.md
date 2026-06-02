@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-05-26
 Review task: `t_731adb81`
-Standard reference: `/Users/calderwong/Desktop/.Overwatch/ecosystem/HAPA_NODE_APP_STANDARDS.md`
+Standard reference: `${HAPA_SYSTEM_ROOT}/ops/overwatch/overwatch/SOURCE/ecosystem/HAPA_NODE_APP_STANDARDS.md`
 
 ## Determination
 
