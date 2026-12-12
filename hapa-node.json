@@ -1,0 +1,5 @@
+{
+  "id": "hapa-spec-scaffold",
+  "name": "hapa-spec-scaffold",
+  "intention": "Preserve design choices and reproducible tests in an append-only specification."
+}
