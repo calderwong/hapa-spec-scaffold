@@ -1,0 +1,44 @@
+{
+  "schema": "hapa.node.manifest.v1",
+  "id": "hapa-spec-scaffold",
+  "name": "hapa-spec-scaffold",
+  "owner_id": "hapa-spec-scaffold",
+  "kind": "tool",
+  "stage": "scaffold",
+  "intention": "Preserve design choices and reproducible tests in an append-only specification.",
+  "use_cases": [
+    "Follow the T-0001 example to compare an expected artifact against its SHA-256 checksum."
+  ],
+  "non_goals": [
+    "The template fixture demonstrates the runner only. It provides no live API or UI."
+  ],
+  "source_ref": ".",
+  "source_revision": "81bac28a864b3500f214698deee4d72765af7834",
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "spec": "SPEC.md",
+    "parity": "docs/FEATURE_PARITY.md"
+  },
+  "interfaces": {
+    "cli": "python3 tests/run_all.py"
+  },
+  "activation": "Only as described in the owner guide. Registration starts nothing.",
+  "dependencies": [
+    "Python 3",
+    "Bash"
+  ],
+  "write_owner": "hapa-spec-scaffold",
+  "privacy": "Source metadata only. Runtime and private evidence stay with their owners.",
+  "launch_eligibility": "No service. Source discovery only.",
+  "verification": {
+    "date": "2026-12-11",
+    "scope": "Verified the guide and ran the T-0001 fixture in isolated scratch with a matching checksum",
+    "result": "Passed the stated source checks. Runtime and human acceptance unassessed."
+  },
+  "limitations": [
+    "The template fixture demonstrates the runner only. It provides no live API or UI."
+  ],
+  "supersedes": null,
+  "board_ref": "hapa-app-hapa-spec-scaffold"
+}
